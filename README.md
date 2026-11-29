@@ -6,7 +6,7 @@ the output is an STL file, viewable through any STL viewer. shown is my fractal 
 
 interestingly generating 2D fractals with different mod values on the binomial expansion result created intricate and different patterns:
 ![image](https://github.com/user-attachments/assets/0ca78f0e-2039-4bab-af0b-e778a21d984f)
-I've lost the 2D code but you can replicate the effect in 3D on the tetrahedron file.
+You can replicate the effect in 3D on the tetrahedron file.
 
 The imaging script is something i wrote up to hack my objects and any image file into minecraft. here is that:
 ![2024-04-06_16 30 51](https://github.com/user-attachments/assets/cbbce703-564c-4a0f-9700-45e2e21d3f20)
